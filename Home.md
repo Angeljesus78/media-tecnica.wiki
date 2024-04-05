@@ -1,0 +1,1 @@
+(https://www.google.com/imgres?q=algoritmo&imgurl=https%3A%2F%2Froa.cedia.edu.ec%2Fwebappscode%2F65%2Falgoritmo.jpg&imgrefurl=https%3A%2F%2Froa.cedia.edu.ec%2Fwebappscode%2F65%2Fcaractersticas_de_un_algoritmo.html&docid=QznIKAUT0rVdtM&tbnid=2TNAR5aI78nhNM&vet=12ahUKEwjC55X2nauFAxWHRjABHVqOACkQM3oECB4QAA..i&w=542&h=451&hcb=2&ved=2ahUKEwjC55X2nauFAxWHRjABHVqOACkQM3oECB4QAA)
