@@ -1,1 +1,1 @@
-![](https://edteam-media.s3.amazonaws.com/community/original/c0806791-d63e-482a-9934-042c1a687648.jpg)
+![](https://edteam-media.s3.amazonaws.com/community/original/c0806791-d63e-482a-9934-042c1a687648.jpg)![](https://edteam-media.s3.amazonaws.com/community/original/c0806791-d63e-482a-9934-042c1a687648.jpg)
