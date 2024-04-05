@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Froa.cedia.edu.ec%2Fwebappscode%2F65%2Fcaractersticas_de_un_algoritmo.html&psig=AOvVaw2s-pnd5gngUxaZp2Cxh7Iu&ust=1712411997782000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJi_yqueq4UDFQAAAAAdAAAAABAE)
+![](https://edteam-media.s3.amazonaws.com/community/original/c0806791-d63e-482a-9934-042c1a687648.jpg)
