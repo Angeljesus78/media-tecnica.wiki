@@ -3,6 +3,8 @@
 
 *![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/aa1bdfed-bb52-453f-a8a3-4e3eb3843277)
 ![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/56ca4f26-c862-42a5-8cb9-f65239e7df9f)
+![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/789353fc-7966-4af5-9df4-4f7f37df373c)
+
 
 
 * ![](https://image.slidesharecdn.com/secuencial-110805071550-phpapp02/85/algoritmo-secuenciales-4-320.jpg?cb=1665996610)
