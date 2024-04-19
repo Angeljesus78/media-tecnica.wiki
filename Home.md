@@ -13,6 +13,10 @@
 * ejercicio suma de dos nùmeros
 ![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/fa400025-3db2-48aa-b46c-2d8585c574eb)
 
+* UML1
+
+![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/ef423ccd-3898-444f-965f-7bfd4fba93b4)
+
 
 
 
