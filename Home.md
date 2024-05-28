@@ -1,3 +1,16 @@
+1. vectores en programación.
+Los vectores en programación son como contenedores que contienen varios elementos del mismo tipo de datos. Puede considerarlos similares a las listas de la vida cotidiana, pero para programas de computadora.
+
+He aquí un ejemplo:
+
+Imagina que estás programando un juego en el que un personaje recolecta elementos. Podrías usar un vector para almacenar los nombres de todos los elementos que el personaje ha recolectado hasta el momento. Este vector puede contener elementos como "moneda", "poción de salud" y "tecla de encendido".
+
+Aquí hay algunos puntos clave sobre los vectores:
+
+Pueden aumentar o reducir su tamaño según sea necesario durante la ejecución del programa (a diferencia de las matrices de tamaño fijo en algunos lenguajes).
+Se accede a los elementos mediante un índice, que es como una posición numérica en la lista (generalmente comenzando desde 0).
+Los vectores son una estructura de datos fundamental utilizada en muchos lenguajes de programación porque ofrecen una forma flexible de almacenar y gestionar colecciones de elementos.
+
 
 *![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/9bd1027d-f89f-4713-ab72-0e2d4b139213)
 
