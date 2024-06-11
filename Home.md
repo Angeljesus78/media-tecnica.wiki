@@ -29,6 +29,9 @@ Los vectores son una estructura de datos fundamental utilizada en muchos lenguaj
 * UML1
 
 ![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/ef423ccd-3898-444f-965f-7bfd4fba93b4)
+* 
+![image](https://github.com/Angeljesus78/media-tecnica/assets/161042980/dfea5ad4-e0ac-4a41-94ad-0cfd6b41cdbb)
+
 
 
 
